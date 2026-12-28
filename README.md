@@ -42,24 +42,34 @@
 
 ## 📂 Projetos em Destaque
 
-### 🔁 [Pipeline de Análise de Vendas — Olist](https://github.com/Lguilerme/pipeline-vendas-olist)
-Pipeline completo de dados em Python aplicado ao dataset público da Olist (~103 mil pedidos).
-Coleta via API do IBGE + SQLite, limpeza, EDA com Matplotlib/Seaborn/Plotly, modelagem com
-RandomForest e XGBoost (previsão de atraso de entrega) e relatório automatizado.
+### 1. [Radar de Vagas — Automação em Nuvem com n8n e IA](https://github.com/Lguilerme/radar-vagas-n8n)
+Pipeline *end-to-end* hospedado no **Google Cloud Platform (`e2-micro`)** que monitora diariamente alertas de vagas no Gmail, cruza as oportunidades com meu currículo (Google Drive) e portfólio no GitHub usando **Gemini API**, e envia um resumo em HTML apenas com vagas de aderência ≥ 70%.
+* **Destaques técnicos:** Infraestrutura enxuta em 2 containers (`n8n` + `Caddy` com HTTPS/DuckDNS), *tuning* de SQLite e heap do Node.js para estabilidade em 1 GB de RAM, e *Retry on Fail* para resiliência a erros `503`.
+* **Stack:** `GCP` `Docker Compose` `n8n` `SQLite` `Caddy` `Gemini API` `Gmail API` `Google Drive API` `GitHub REST API`
 
-### 📊 [Análise de Vendas Empresarial](https://github.com/Lguilerme/AnaliseVendasEmpresarial)
-Análise exploratória completa de um dataset de vendas fictício com Python, Pandas, NumPy e Matplotlib.
-Inclui limpeza e padronização de dados, segmentação de clientes (VIP / Não VIP), análise temporal
-e mais de 10 visualizações — barras, histogramas, boxplots, pizza e dispersão.
+---
 
-### 📊 [Análise de Dados com Python](https://github.com/Lguilerme/Treinamento-Python)
-Análises exploratórias com **Pandas, NumPy, Matplotlib e Seaborn** — incluindo limpeza de dados,
-transformações e geração de gráficos (barras, colunas, BoxPlot, pizza) para suporte à tomada de decisão.
+### 2. [Pipeline de Vendas e Entregas — Olist E-commerce](https://github.com/Lguilerme/pipeline-vendas-olist)
+Pipeline completo de dados em **Python** aplicado ao dataset público da Olist, cobrindo coleta, limpeza, análise exploratória (EDA), modelagem preditiva de entregas com **RandomForest** e **XGBoost**, e geração de relatório automatizado.
+* **Stack:** `Python` `Pandas` `Scikit-Learn` `XGBoost` `ETL` `EDA`
 
-### 📈 [Segmentação de Vendas com Excel](https://github.com/Lguilerme/Projeto-Hashtag-Excel)
-Tratamento e visualização de **474 registros de vendas** (R$ 1,17M de faturamento) usando apenas Excel.
-Segmentação por cliente, tipo de pagamento e linha do tempo interativa.
+---
 
+### 3. [Análise de Vendas Empresarial](https://github.com/Lguilerme/AnaliseVendasEmpresarial)
+Tratamento e limpeza de dados, segmentação de clientes, análise exploratória e construção de visualizações e KPIs para apoio à tomada de decisão.
+* **Stack:** `Python` `Pandas` `Matplotlib` `EDA` `KPIs`
+
+---
+
+### 4. [Treinamento Python — Análise e Visualização Estatística](https://github.com/Lguilerme/Treinamento-Python)
+Estudo prático de tratamento de dados e geração de gráficos estratégicos (barras, colunas, boxplot e pizza) em **Jupyter Notebook**.
+* **Stack:** `Python` `Jupyter Notebook` `Pandas` `Data Visualization`
+
+---
+
+### 5. [Projeto Excel — Tratamento e Dashboards](https://github.com/Lguilerme/Projeto-Hashtag-Excel)
+Limpeza, estruturação de indicadores e criação de visualizações de dados utilizando exclusivamente **Microsoft Excel**.
+* **Stack:** `Excel` `Dashboards` `Data Analysis` `KPIs`
 ---
 
 ## 📚 Atualmente estudando
